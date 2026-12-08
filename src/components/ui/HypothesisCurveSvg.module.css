@@ -1,0 +1,33 @@
+.wrapper {
+  width: 100%;
+  background-color: var(--bg-surface-subtle);
+  border-radius: 10px;
+  padding: 14px 16px 10px;
+  border: 1px solid var(--border-subtle);
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.axisLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+  fill: var(--text-muted);
+}
+
+.tickLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--text-secondary);
+}
+
+.badgeText {
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+  font-weight: 700;
+  fill: #854D0E;
+}
